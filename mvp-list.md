@@ -12,8 +12,9 @@ this project implements the following mvps:
 ### 3. randomness of obstacles (1 day)
 + rendered obstacles will have various colors, movement, and shapes
 
-### 4. restart (1 day)
-+ upon loss, the player has to option to restart
+### 4. collision (1 day)
++ game ends when player piece collides with any invalid obstacles
++ ending screen display final score and option to replay
 
 ### 5. production README (0.5 days)
 
