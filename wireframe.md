@@ -1,0 +1,1 @@
+![wireframe](/dist/assets/wireframe.png)
