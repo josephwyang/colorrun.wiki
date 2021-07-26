@@ -14,7 +14,6 @@ this project implements the following mvps:
 
 ### 4. restart (1 day)
 + upon loss, the player has to option to restart
-+ high scores will be tracked in the database
 
 ### 5. production README (0.5 days)
 
@@ -26,3 +25,6 @@ this project implements the following mvps:
 
 ### customizable color palette
 + players can customize the color palette used in the game
+
+### high scores
++ will be tracked in the database
