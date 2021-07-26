@@ -4,4 +4,4 @@
 + [mvp list](mvp-list)
 + [wireframe](wireframe)
 + [technologies](technologies)
-+ [timeline](timeline)
++ [wireframe](wireframe)
