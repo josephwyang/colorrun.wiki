@@ -1,0 +1,1 @@
+Star Mapper is a game where players shoot their star to reach random points within space while avoiding obstacles. Every level, when the star successfully reaches their goal, a new destination with new obstacles are spawned.
