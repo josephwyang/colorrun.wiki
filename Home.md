@@ -1,1 +1,1 @@
-Welcome to the star_mapper wiki!
+colorrun is a game where players use their arrow keys to the player piece. They must avoid obstacles while the game board pans across the screen.
