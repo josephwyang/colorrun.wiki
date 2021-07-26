@@ -1,3 +1,1 @@
-[[https://www.github.com/josephwyang/colorrun/dist/assets/wireframe.png|alt=wireframe]]
-
-![wireframe](https://www.github.com/josephwyang/colorrun/dist/assets/wireframe.png)
+![wireframe](https://github.com/josephwyang/colorrun/blob/main/dist/assets/wireframe.png)
