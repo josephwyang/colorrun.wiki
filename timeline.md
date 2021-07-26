@@ -11,7 +11,6 @@
 
 ### Wednesday
 + implement collision functionality
-+ explore 3D collision libraries
 
 ### Thursday
 + style page
