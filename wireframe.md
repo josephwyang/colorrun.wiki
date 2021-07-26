@@ -1,1 +1,1 @@
-![wireframe](/dist/assets/wireframe.png)
+[[https://www.github.com/josephwyang/colorrun/dist/assets/wireframe.png|alt=wireframe]]
