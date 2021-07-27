@@ -1,4 +1,4 @@
-colorrun is a game where players use their arrow keys to move the player piece, avoiding obstacles while the game board pans across the screen
+[colorrun](https://josephwyang.github.io/colorrun/) is a game where players use their arrow keys to move the player piece, avoiding obstacles while the game board pans across the screen
 
 this project implements the following mvps:
 
